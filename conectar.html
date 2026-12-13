@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Connect your WhatsApp number · Symmetrybot</title>
-<meta name="description" content="Link your WhatsApp Business account to your Symmetrybot assistant with Facebook Login.">
+<title>Connect your WhatsApp number · SymmetryBot</title>
+<meta name="description" content="Link your WhatsApp Business account to your SymmetryBot assistant with Facebook Login.">
 <style>
   :root {
     --ink: #16322b;
@@ -59,12 +59,14 @@
   footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: 0.95rem; }
   footer a { color: var(--accent); margin-right: 1.25rem; }
 </style>
+<link rel="stylesheet" href="legal.css">
+<link rel="icon" href="assets/symmetrybot-mark.svg" type="image/svg+xml">
 </head>
 <body>
 <main data-connection-api="https://symmetry-meta-connect.splendidanole128.chatgpt.site">
   <div class="mark" aria-hidden="true"></div>
-  <h1>Connect your WhatsApp number to Symmetrybot</h1>
-  <p>Connect your WhatsApp Business account to Symmetrybot. Our team sets up an AI assistant with your business information to answer customer questions. You choose the account and number to connect.</p>
+  <h1>Connect your WhatsApp number to SymmetryBot</h1>
+  <p>Connect your WhatsApp Business account to SymmetryBot. Our team sets up an AI assistant with your business information to answer customer questions. You choose the account and number to connect.</p>
 
   <h2>What happens when you connect</h2>
   <ol>
@@ -72,7 +74,7 @@
     <li>Pick or create your WhatsApp Business account and phone number.</li>
     <li>Complete the verification steps Meta shows you, then return here to confirm your account and number.</li>
   </ol>
-  <p>You choose which WhatsApp assets Symmetrybot can access. We use the authorized account information to verify your connection and prepare your messaging service. Facebook handles your sign-in.</p>
+  <p>You choose which WhatsApp assets SymmetryBot can access. We use the authorized account information to verify your connection and prepare your messaging service. Facebook handles your sign-in.</p>
 
   <div class="actions">
     <button id="btn-new" class="primary" type="button" disabled>Connect with Facebook</button>
@@ -118,7 +120,7 @@
       body: value ? JSON.stringify(value) : undefined,
       cache: 'no-store'
     });
-    if (!result.headers.get('content-type')?.includes('application/json')) throw new Error('Connections are being prepared. Please contact Symmetrybot.');
+    if (!result.headers.get('content-type')?.includes('application/json')) throw new Error('Connections are being prepared. Please contact SymmetryBot.');
     const data = await result.json();
     if (!result.ok) throw new Error(data.message || 'The connection could not be completed.');
     return data;
@@ -220,7 +222,7 @@
   // Avoid an old sign-in response cached before the owner enabled public access.
   api('/api/config?check=' + Date.now()).then(data => {
     configured = data.configured === true;
-    render(configured ? 'Ready to connect your WhatsApp account' : 'Connections are being prepared. Please contact Symmetrybot.');
+    render(configured ? 'Ready to connect your WhatsApp account' : 'Connections are being prepared. Please contact SymmetryBot.');
     setButtons();
   }).catch(error => { render('Connection unavailable'); showError(error.message); });
 })();

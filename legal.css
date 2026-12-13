@@ -1,0 +1,27 @@
+@font-face {
+  font-family: Manrope;
+  src: url('assets/manrope-regular.ttf') format('truetype');
+  font-weight: 400 500;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark !important;
+  --papel: #05070c !important;
+  --tinta: #f6f8ff !important;
+  --tinta-suave: #afbdd4 !important;
+  --indigo: #a8c6ff !important;
+  --linea: #28354a !important;
+  --bg: #05070c !important;
+  --ink: #f6f8ff !important;
+  --muted: #afbdd4 !important;
+  --line: #28354a !important;
+  --accent: #a8c6ff !important;
+}
+body { background: #05070c !important; color: #f6f8ff !important; font-family: Manrope, 'Segoe UI', sans-serif !important; }
+a { color: #a8c6ff; }
+.marca svg { color: #a8c6ff; }
+.card, .status { background: #101b30 !important; color: #f6f8ff !important; border-color: #34435c !important; }
+.hint, .lead, footer { color: #afbdd4 !important; }
+button { border-radius: 30px !important; }
+button:not(:disabled) { background: #dbe8ff !important; color: #0b1931 !important; }
+::selection { background: #b9d0ff; color: #05070c; }
