@@ -1,82 +1,97 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-DO">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#05070c">
-  <meta name="description" content="SymmetryBot es un prototipo funcional de atención comercial por WhatsApp. Explora su catálogo, CRM, cotizaciones PDF y próxima validación con MIPYMES dominicanas.">
-  <title>SymmetryBot — Atención por WhatsApp en validación</title>
-  <link rel="canonical" href="https://symmetrybot.app/">
-  <link rel="icon" href="assets/symmetrybot-mark.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/manrope-regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#040913">
+<title>SymmetryBot — Atención y ventas por WhatsApp</title>
+<meta name="description" content="Prueba el asistente de WhatsApp de SymmetryBot. Responde desde tu catálogo, prepara cotizaciones y te deja tomar el control del chat. Desarrollado en República Dominicana.">
+<link rel="canonical" href="https://symmetrybot.app/">
+<link rel="icon" href="assets/symmetrybot-mark.svg" type="image/svg+xml">
+<link rel="preload" href="orbita.webp" as="image" fetchpriority="high">
+<link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="orbita.css">
+<script defer src="orbita.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="site-header wrap" id="inicio">
-    <a class="brand" href="#inicio" aria-label="SymmetryBot, inicio"><img src="assets/symmetrybot-mark.svg" width="36" height="36" alt=""><span>Symmetry<span class="brand-bot">Bot</span></span></a>
-    <p class="project-state">Prototipo funcional en validación técnica</p>
-    <a class="header-contact" href="mailto:symmetrybot.app@gmail.com">Contactar al equipo</a>
-  </header>
-  <main id="contenido">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-masthead"><h1 id="hero-title">SymmetryBot</h1><p>Desarrollo tecnológico<br>República Dominicana</p></div>
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <h2>Atención comercial<br>con criterio humano.</h2>
-          <p class="lead">Exploramos cómo la IA puede ayudar a las MIPYMES a responder consultas, preparar cotizaciones y dar continuidad a sus oportunidades por WhatsApp.</p>
-          <p class="hero-stage">El prototipo ya funciona con nuestro catálogo inicial. El siguiente paso es evaluar su uso en negocios participantes.</p>
-          <div class="actions"><a class="button glass primary" href="https://wa.me/18493423578?text=Hola%2C%20quiero%20probar%20el%20prototipo%20de%20SymmetryBot" target="_blank" rel="noopener noreferrer">Probar en WhatsApp</a><a class="quiet-link" href="#validacion">Conocer la validación</a></div>
-          <p class="contact-caption">Prototipo de WhatsApp <a href="https://wa.me/18493423578" target="_blank" rel="noopener noreferrer">+1 849-342-3578</a></p>
-        </div>
-        <figure class="product-scene" aria-labelledby="scene-caption">
-          <div class="conversation-window">
-            <div class="window-heading"><img src="assets/symmetrybot-mark.svg" alt="" width="30" height="30"><div><strong>SymmetryBot</strong><span>Recorrido ilustrativo del prototipo</span></div><button id="demo-reset" class="reset-button" type="button" aria-label="Reiniciar recorrido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button></div>
-            <div class="demo-conversation" id="demo-conversation" role="log" aria-live="polite" aria-label="Ejemplo de conversación"><p class="bubble visitor">Quiero conocer los planes para mi negocio.</p><p class="bubble assistant">Puedo mostrarte el catálogo y ayudarte a preparar una cotización. ¿Quieres ver los planes?</p></div>
-            <div class="demo-action"><button id="demo-next" class="demo-next" type="button">Ver planes</button></div>
-            <div class="demo-steps" role="group" aria-label="Etapas del recorrido"><button data-step="0" aria-pressed="true" type="button">Consulta</button><button data-step="1" aria-pressed="false" type="button">Plan</button><button data-step="2" aria-pressed="false" type="button">Cotización</button><button data-step="3" aria-pressed="false" type="button">Asesor</button></div>
-          </div>
-          <div class="quote-sheet" aria-hidden="true"><div class="quote-brand">SymmetryBot</div><p>Cotización de muestra</p><h3>Plan Plus</h3><div class="quote-rule"></div><dl><div><dt>Mensualidad</dt><dd>RD$5,990</dd></div><div><dt>Implementación</dt><dd>RD$6,500</dd></div></dl><p class="quote-small">Atención por texto, audio con respuesta escrita y CRM.</p><div class="quote-stamp">Envío con confirmación</div></div>
-          <figcaption id="scene-caption">Explora el recorrido. Esta simulación local no genera documentos ni envía datos.</figcaption>
-        </figure>
-      </div>
-      <div class="hero-foot"><span>Catálogo propio como fuente comercial</span><span>Cotizaciones con confirmación</span><span>Intervención humana</span></div>
-    </section>
-    <section class="section wrap" id="prototipo" aria-labelledby="prototype-title">
-      <div class="section-heading"><h2 id="prototype-title">Lo que ya podemos<br>poner a prueba.</h2><p>El desarrollo actual trabaja con los servicios de Symmetry. Cada nuevo negocio requiere configuración, revisión de su catálogo y pruebas de aceptación.</p></div>
-      <div class="capabilities">
-        <article><div class="capability-title"><h3>Atención desde el catálogo</h3><span class="status">Activa</span></div><p>Respuestas comerciales por texto con precios, condiciones y alcance definidos por el negocio. Las notas de voz reciben una respuesta escrita. El análisis de imágenes se limita al contexto comercial.</p></article>
-        <article><div class="capability-title"><h3>Cotizaciones y oportunidades</h3><span class="status">Probadas</span></div><p>Generación de PDF tras confirmar el envío, registro de contactos y oportunidades en el CRM y seguimiento de cotizaciones con consentimiento específico.</p></article>
-        <article><div class="capability-title"><h3>El propietario toma el control</h3><span class="status">Probado</span></div><p>El asistente pausa la conversación cuando el propietario responde desde WhatsApp Business o cuando el cliente solicita un asesor. El operador decide cuándo reactivarlo.</p></article>
-      </div>
-      <div class="scope-note"><p>Los nuevos recorridos de seguimiento con plantillas de Meta y la gestión ampliada de estados de entrega siguen pendientes de aceptación. Agendas, inventarios, pedidos y otros sistemas se evalúan como integraciones específicas.</p></div>
-    </section>
-    <section class="architecture-section" id="arquitectura" aria-labelledby="architecture-title"><div class="wrap">
-      <div class="section-heading"><h2 id="architecture-title">Una arquitectura<br>que se puede evaluar.</h2><p>Un canal de conversación, una fuente comercial definida y acciones sujetas a controles. Así está organizado el prototipo actual.</p></div>
-      <ol class="architecture-flow" aria-label="Recorrido de un mensaje"><li><strong>WhatsApp</strong><span>Meta entrega el mensaje, el audio o la imagen.</span></li><li><strong>Controles</strong><span>n8n comprueba la pausa, el contexto y el cupo.</span></li><li><strong>Respuesta y acción</strong><span>Consulta del catálogo, IA o cotización confirmada.</span></li><li><strong>Registro comercial</strong><span>CRM, consentimiento y próxima acción en Data Tables.</span></li></ol>
-      <div class="architecture-detail"><div><h3>Servicios que intervienen</h3><p>Meta para WhatsApp. n8n Cloud y Data Tables para la operación. Anthropic para las respuestas de texto. OpenAI para transcribir audio y analizar imágenes. Generador PDF propio para cotizaciones.</p></div><div><h3>Seguridad como línea de validación</h3><p>El prototipo incorpora controles de pausa, consentimiento y consumo. La evaluación de permisos, aislamiento entre negocios y tratamiento de datos forma parte del trabajo de validación previsto.</p><a class="quiet-link" href="privacidad.html">Revisar el tratamiento de datos</a></div></div>
-    </div></section>
-    <section class="section wrap validation-section" id="validacion" aria-labelledby="validation-title">
-      <div class="section-heading"><h2 id="validation-title">Del prototipo<br>a la evidencia.</h2><p>El proyecto se encuentra en desarrollo y validación técnica. Buscamos preparar una evaluación piloto con MIPYMES dominicanas antes de ampliar su implementación.</p></div>
-      <div class="validation-grid"><div class="research-statement"><h3>Una pregunta de investigación aplicada</h3><p>¿Cómo apoyar la atención comercial de una MIPYME por WhatsApp manteniendo la información del catálogo, la intervención humana y el control sobre sus datos?</p><a class="button glass" href="mailto:symmetrybot.app@gmail.com?subject=Inter%C3%A9s%20en%20validaci%C3%B3n%20piloto%20de%20SymmetryBot">Conversar sobre el piloto</a></div><div class="milestones"><div><span>Estado actual</span><h3>Validación técnica</h3><p>Pruebas con el catálogo propio, mensajes, audio, imágenes, CRM y documentos PDF.</p></div><div><span>Siguiente etapa</span><h3>Piloto en negocios</h3><p>Definir participantes, alcance, consentimiento y criterios de evaluación con cada negocio.</p></div><div><span>Qué queremos medir</span><h3>Atención, precisión y control</h3><p>Tiempos de respuesta, fidelidad al catálogo, errores, intervención humana y continuidad de las oportunidades. Los resultados se documentarán durante la evaluación.</p></div></div></div>
-      <p class="academic-note">Iniciativa estudiantil de desarrollo tecnológico orientada a la investigación aplicada y a la digitalización segura de las MIPYMES en República Dominicana. La incorporación de negocios se realiza con acompañamiento y pruebas de aceptación.</p>
-    </section>
-    <section class="section wrap economics-section" id="sostenibilidad" aria-labelledby="economics-title">
-      <div class="section-heading"><h2 id="economics-title">Un modelo de<br>sostenibilidad definido.</h2><p>El proyecto contempla planes y costos de implementación. El alcance de una participación piloto y sus condiciones se acuerdan por separado, antes de activar el servicio.</p></div>
-      <details class="economics-details"><summary>Consultar planes, cupos y costos</summary><div class="table-scroll" tabindex="0" role="region" aria-label="Comparación de planes"><table><caption>Referencia económica de los planes definidos</caption><thead><tr><th scope="col">Plan</th><th scope="col">Mensualidad</th><th scope="col">Implementación</th><th scope="col">Cupos mensuales</th></tr></thead><tbody><tr><th scope="row">Esencial</th><td>RD$2,990</td><td>RD$3,500</td><td>1,000 respuestas de texto</td></tr><tr><th scope="row">Plus</th><td>RD$5,990</td><td>RD$6,500</td><td>2,000 respuestas, 120 minutos de audio y CRM</td></tr><tr><th scope="row">Comercial Pro</th><td>RD$9,990</td><td>RD$12,500</td><td>3,500 respuestas, 240 minutos de audio, 150 imágenes y 100 PDF</td></tr></tbody></table></div><div class="plan-terms"><p>Pro incorpora imágenes, cotizaciones PDF y seguimiento conforme a su configuración y aceptación. El audio recibe respuesta escrita. Las llamadas y las respuestas habladas quedan fuera del alcance.</p><p>La implementación se divide en 50 % al aceptar el alcance y 50 % al aprobar las pruebas. Tras la activación y aceptación funcional hay siete días sin mensualidad. La mensualidad posterior se paga por adelantado.</p><p>Impuestos, cargos de Meta, licencias, anuncios e integraciones adicionales se confirman por separado.</p></div></details>
-    </section>
-    <section class="section wrap faq-section" id="preguntas" aria-labelledby="faq-title"><h2 id="faq-title">Antes de participar.</h2><div class="faq-list">
-      <details><summary>¿En qué etapa se encuentra SymmetryBot?</summary><p>Contamos con un prototipo funcional probado con el catálogo de Symmetry. Estamos preparando su validación piloto en MIPYMES. La web distingue las funciones implementadas de las pruebas y recorridos pendientes.</p></details>
-      <details><summary>¿Ya hay resultados medidos en otros negocios?</summary><p>En esta web presentamos el desarrollo y las pruebas técnicas actuales. Los resultados del piloto, como tiempos de respuesta y eficiencia operativa, se documentarán cuando se realice la evaluación con los negocios participantes.</p></details>
-      <details><summary>¿Qué puedo probar desde WhatsApp?</summary><p>Puedes consultar los servicios del catálogo inicial, revisar los planes, solicitar una cotización y pedir hablar con un asesor. El menú confirma los datos y pide autorización antes de enviar el PDF.</p></details>
-      <details><summary>¿Puedo usar mi número de WhatsApp Business?</summary><p>La compatibilidad y la conexión con Meta se revisan durante la incorporación asistida. La conexión por sí sola no activa un asistente. El equipo configura el catálogo y completa las pruebas contigo.</p></details>
-      <details><summary>¿Qué ocurre cuando interviene una persona?</summary><p>Cuando el propietario responde desde WhatsApp Business o el cliente pide un asesor, la automatización se pausa en esa conversación. El operador puede reactivarla de forma explícita.</p></details>
-      <details><summary>¿Cómo se usan los mensajes y archivos?</summary><p>Meta entrega los mensajes a n8n. El texto necesario se procesa con Anthropic, y el audio y las imágenes correspondientes con OpenAI. El catálogo, CRM, cotizaciones y controles se conservan en Data Tables. Consulta los detalles y las vías de solicitud en la <a href="privacidad.html">política de privacidad</a>.</p></details>
-    </div></section>
-    <section class="contact-section wrap" id="contacto"><h2>Ayúdanos a llevarlo<br>a una operación real.</h2><div><p>Si tu negocio quiere explorar la validación piloto, cuéntanos cómo atiendes hoy y qué consultas se repiten.</p><a class="button glass primary" href="mailto:symmetrybot.app@gmail.com?subject=Inter%C3%A9s%20en%20validaci%C3%B3n%20piloto%20de%20SymmetryBot">Contactar por correo</a><a class="quiet-link" href="https://wa.me/18099641618" target="_blank" rel="noopener noreferrer">Hablar con el equipo por WhatsApp</a></div></section>
-  </main>
-  <footer class="site-footer wrap"><a class="brand" href="#inicio" aria-label="SymmetryBot, inicio"><img src="assets/symmetrybot-mark.svg" width="32" height="32" alt=""><span>Symmetry<span class="brand-bot">Bot</span></span></a><p>Desarrollado en República Dominicana.<br>Prototipo en validación técnica.</p><nav aria-label="Información del proyecto"><a href="privacidad.html">Privacidad</a><a href="terminos.html">Condiciones</a><a href="eliminacion-datos.html">Eliminar datos</a><a href="conectar.html">Conexión asistida</a></nav><small>© 2026 SymmetryBot</small><label class="display-preference"><input id="reduce-transparency" type="checkbox">Reducir transparencias</label></footer>
-  <nav class="dock glass" aria-label="Navegación principal"><span class="dock-selection" aria-hidden="true"></span><a href="#prototipo">Prototipo</a><a href="#arquitectura">Arquitectura</a><a href="#validacion">Validación</a><a class="dock-cta" href="https://wa.me/18493423578?text=Hola%2C%20quiero%20probar%20SymmetryBot" target="_blank" rel="noopener noreferrer">Probar WhatsApp</a></nav>
-</body>
-</html>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3 21.2 4.4 16A9.6 9.6 0 1 1 8 20z"/><path fill="currentColor" stroke="none" d="M8.1 6.9c.3-.2 1.2-.2 1.4.2l1.1 2.5c.2.6-.5 1.2-.8 1.6-.3.3 1.3 2.5 3.6 3.4.5.2 1-1.3 1.6-1.5.3-.1 2.8 1.1 2.9 1.4.2 1.9-1.4 3-3.2 2.8-3.6-.6-7.1-4.1-8-7.1-.3-1.3.3-2.7 1.4-3.3Z"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-6 4V5a2 2 0 0 1 2-2ZM8 9h8m-8 4h5"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM13 2v6h6m-10 5h6m-6 4h4"/></symbol>
+<symbol id="human" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4 20 12 7 20Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.4" d="M8 5v14M16 5v14"/></symbol>
+</svg>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="glass">
+<a class="brand" href="#inicio" aria-label="SymmetryBot, inicio"><img width="36" height="36" alt="" src="assets/symmetrybot-mark.svg">SymmetryBot</a>
+<nav id="nav" aria-label="Navegación principal"><a href="#inicio" aria-current="location">Inicio</a><a href="#prototipo">Demo</a><a href="#arquitectura">Funciones</a><a href="#planes">Planes</a><a href="#preguntas">Preguntas</a></nav>
+<a class="talk" href="#contacto">Hablemos</a><button id="menu" type="button" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main id="contenido">
+<section class="hero" id="inicio">
+<div class="panorama"><img alt="" src="orbita.webp" fetchpriority="high" width="1942" height="809"><canvas aria-hidden="true" id="stars"></canvas></div>
+<div class="hero-copy">
+<h1>Tu WhatsApp,<br><em>siempre activo.</em></h1>
+<p>SymmetryBot responde consultas, prepara cotizaciones y te deja tomar el control de cada conversación.</p>
+<div class="actions">
+<a class="btn main" href="https://wa.me/18099641618?text=Hola%2C%20quiero%20conocer%20los%20planes" target="_blank" rel="noopener noreferrer"><svg><use href="#wa"/></svg>Probar en WhatsApp</a>
+<a class="btn glass" href="#prototipo"><svg><use href="#play"/></svg>Ver demo</a>
+</div></div>
+<div class="h-foot"><a href="#prototipo" class="explore"><span></span>Explorar</a><button type="button" class="motion glass" aria-label="Pausar animación" title="Pausar animación" hidden><svg><use href="#pause"/></svg></button></div>
+</section>
+<section class="wrap split chunk" id="prototipo">
+<div><div class="eyebrow">Demo interactiva</div>
+<h2>Del primer mensaje<br> a la <em>cotización.</em></h2>
+<p>Elige qué quieres probar. Este ejemplo usa los servicios de SymmetryBot y se ejecuta en tu navegador.</p>
+<div class="choices" role="group" aria-label="Ejemplos de conversación">
+<button aria-pressed="true"><svg><use href="#chat"/></svg>Consultar el catálogo</button>
+<button aria-pressed="false"><svg><use href="#file"/></svg>Pedir una cotización</button>
+<button aria-pressed="false"><svg><use href="#human"/></svg>Hablar con una persona</button>
+</div></div>
+<div class="scene">
+<div class="phone glass">
+<div class="phonehead"><img src="assets/symmetrybot-mark.svg" width="38" height="38" alt=""><strong>SymmetryBot</strong><small>Simulación</small></div>
+<div class="conversation" role="log" aria-label="Conversación ilustrativa" aria-live="polite"><div class="sent">¿Qué incluye el plan Plus?</div><div>Responde por texto, entiende notas de voz y registra oportunidades de venta. Incluye hasta 2,000 respuestas mensuales.</div></div>
+<div class="replies"><button>Ver precio</button><button>Solicitar PDF</button></div></div>
+<small>La demo no envía mensajes ni genera documentos reales.</small></div>
+</section>
+<section class="chunk wrap" id="arquitectura">
+<div class="eyebrow">Funciones</div><h2>Tu negocio pone <em>las reglas.</em></h2>
+<div class="features">
+<details open name="funciones"><summary>Respuestas desde tu catálogo</summary><p>Configuramos tus productos, precios y condiciones. Si falta un dato, el asistente puede dejar la consulta en manos de tu equipo.</p></details>
+<details name="funciones"><summary>Notas de voz e imágenes</summary><p>Desde Plus, el asistente entiende audios y responde por escrito. Comercial Pro también analiza imágenes relacionadas con tu catálogo.</p></details>
+<details name="funciones"><summary>Oportunidades y seguimiento</summary><p>El CRM registra el interés, la necesidad y la próxima acción. En Comercial Pro, el cliente puede confirmar una cotización en PDF y autorizar un recordatorio.</p></details>
+<details name="funciones"><summary>Intervención humana</summary><p>Cuando respondes desde WhatsApp Business, el bot se pausa solo en ese chat. También puede hacerlo si el cliente pide un asesor. Tú decides cuándo reactivarlo.</p></details>
+</div></section>
+<section class="pricing" id="planes"><div class="wrap chunk" id="sostenibilidad">
+<div class="eyebrow">Planes para negocios</div><h2>Elige según <em>tu volumen.</em></h2>
+<div class="switch" role="group" aria-label="Precio destacado"><button aria-pressed="true">Mensualidad</button><button aria-pressed="false">Implementación</button></div>
+<div class="grid">
+<article><h3>Esencial</h3><p>Para consultas por texto.</p><strong>RD$2,990</strong><span> al mes</span><small>Implementación única de RD$3,500</small>
+<ul><li>1,000 respuestas al mes</li><li>Catálogo de hasta 50 registros</li><li>Memoria y pausa por chat</li><li>1 revisión de contenido al mes</li></ul>
+<a class="btn glass" href="https://wa.me/18099641618?text=Cotizar%20Esencial" target="_blank" rel="noopener noreferrer">Cotizar Esencial</a></article>
+<article><h3>Plus</h3><p>Para atender audios y organizar ventas.</p><strong>RD$5,990</strong><span> al mes</span><small>Implementación única de RD$6,500</small>
+<ul><li>2,000 respuestas al mes</li><li>120 minutos de audio entrante</li><li>CRM de contactos y oportunidades</li><li>2 revisiones de contenido al mes</li></ul>
+<a class="btn main" href="https://wa.me/18099641618?text=Cotizar%20Plus" target="_blank" rel="noopener noreferrer">Cotizar Plus</a></article>
+<article><h3>Comercial Pro</h3><p>Para cotizar y dar seguimiento.</p><strong>RD$9,990</strong><span> al mes</span><small>Implementación única de RD$12,500</small>
+<ul><li>3,500 respuestas y 240 min de audio</li><li>150 imágenes y 100 PDF al mes</li><li>Catálogo de hasta 200 registros</li><li>3 revisiones de contenido al mes</li></ul>
+<a class="btn glass" href="https://wa.me/18099641618?text=Cotizar%20Pro" target="_blank" rel="noopener noreferrer">Cotizar Pro</a></article>
+</div>
+<p class="terms">Cada plan cubre un negocio y un número. Subtotales sujetos a confirmación fiscal. Los cargos de Meta, anuncios, licencias adicionales y consumos extra se cotizan aparte. <a href="#prueba">Consulta cómo funcionan los siete días sin mensualidad.</a></p>
+</div></section>
+<section class="wrap chunk split faq" id="preguntas">
+<div><div class="eyebrow">Preguntas frecuentes</div><h2>Antes de<br><em>empezar.</em></h2></div>
+<div><details id="prueba"><summary>¿Cómo se pagan los primeros siete días?</summary><p>La implementación se paga en dos partes. Abonas el 50 % al aceptar el alcance y el otro 50 % al aprobar las pruebas. Tras la activación y aceptación funcional tienes siete días sin mensualidad. Después, la mensualidad se paga por adelantado.</p></details>
+<details><summary>¿Puedo conservar mi WhatsApp Business?</summary><p>Revisamos con Meta si tu cuenta es compatible con el uso simultáneo de la aplicación y la plataforma. Antes de activar el asistente, probamos contigo el catálogo y la pausa manual.</p></details>
+<details id="validacion"><summary>¿En qué etapa está SymmetryBot?</summary><p>El prototipo funciona con el catálogo de Symmetry. Preparamos la validación piloto con MIPYMES dominicanas para medir tiempos de respuesta y continuidad comercial. Cada implementación se revisa con el negocio. Los recorridos con plantillas requieren validación. Pedidos, inventarios externos y agendas se evalúan por separado.</p></details>
+<details><summary>¿Qué ocurre con los datos del chat?</summary><p>Meta entrega el mensaje a n8n, que comprueba la pausa y el consumo. Usamos Anthropic para el texto y OpenAI para audio e imágenes. El catálogo, los controles, las cotizaciones y el CRM se guardan en Data Tables. <a href="privacidad.html">Ver política de privacidad</a>.</p></details></div>
+</section>
+<section id="contacto" class="contact chunk">
+<div class="eyebrow">Contacto</div><h2>Conversemos por <em>WhatsApp.</em></h2><p>Cuéntanos qué te preguntan más tus clientes.</p>
+<a class="btn main" target="_blank" rel="noopener noreferrer" href="https://wa.me/18099641618?text=Hola%2C%20quiero%20probar%20SymmetryBot%20en%20mi%20negocio"><svg><use href="#wa"/></svg>Hablar con el equipo</a>
+<a class="mail" href="mailto:symmetrybot.app@gmail.com">symmetrybot.app@gmail.com</a></section>
+</main>
+<footer class="wrap"><a class="brand" href="#inicio"><img width="32" height="32" alt="" src="assets/symmetrybot-mark.svg">SymmetryBot</a><nav aria-label="Información legal"><a href="privacidad.html">Privacidad</a><a href="terminos.html">Condiciones</a><a href="eliminacion-datos.html">Eliminar datos</a><a href="conectar.html">Conexión asistida</a></nav>
+<small>© 2026 SymmetryBot · República Dominicana · Prototipo en validación</small><label><input type="checkbox" id="opaque"> Reducir transparencias</label></footer>
+</body></html>
